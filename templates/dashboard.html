@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: blue;
+    }
+
+    nav {
+      margin-bottom: 30px;
+    }
+
+    .welcome {
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    .dashboard-text {
+      margin-top: 20px;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+
+    <nav>
+    <a href="{{ url_for('dashboard') }}">Home</a>
+    <a href="{{ url_for('create_employees') }}">Create Employee</a>
+     <a href="{{ url_for('employees') }}">Employee Details</a>
+    <a href="{{ url_for('logout') }}">Logout</a>
+</nav>
+  
+
+  <!-- Welcome Message -->
+  <div class="welcome">
+    Welcome, {{ user }}
+  </div>
+
+  <!-- Dashboard Text -->
+  <div class="dashboard-text">
+    This is your dashboard home page.
+  </div>
+
+</body>
+</html>
